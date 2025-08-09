@@ -153,7 +153,7 @@ export const SkillsInfo = [
       image: jwellary,
       tags: [ "HTML", "CSS", "JavaScript", "Figma"],
       github: "https://github.com/darkhit18/TASK-2-NOVANECTAR.git",
-      webapp: "https://jwellaary.netlify.app/",
+      webapp: "https://jwelllary.netlify.app/",
     },
     {
       id: 2,
@@ -162,7 +162,7 @@ export const SkillsInfo = [
         "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
       image: removebgLogo,
       tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
-      github: "https://github.com/darkhit18/Image-Background-Remover.git",
-      webapp: "https://background-removr.netlify.app/",
+      github: "https://github.com/darkhit18/RemoveYourBg.git",
+      webapp: "https://removeyorbg.netlify.app/",
     },
   ];  
