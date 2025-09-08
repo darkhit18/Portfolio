@@ -34,7 +34,7 @@ const Footer = () => {
             </button>
           ))}
         </nav>
- 
+
 
         {/* Copyright Text */}
         <p className="text-sm text-gray-400 mt-6">

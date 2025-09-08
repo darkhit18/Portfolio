@@ -32,9 +32,10 @@ import schoollogo from './assets/education_logo/schoollogo.png';
  
 
 // Project Section Logo's
-import AdminPanel from './assets/work_logo/Admin Panel.png';
-import jwellary from './assets/work_logo/jwellary.png';
-import removebgLogo from './assets/work_logo/remove_bg.png';
+import Airbnb from './assets/work_logo/Airbnb.png';
+import adminpanel from './assets/work_logo/adminpanel.png';
+import Todolist from './assets/work_logo/Todo-list.png';
+import { list } from 'postcss';
 
 
 export const SkillsInfo = [
@@ -137,32 +138,32 @@ export const SkillsInfo = [
   export const projects = [
     {
       id: 0,
-      title: "Admin Panel",
+      title: "Airbnb",
       description:
-        "This Admin Panel was developed as part of a group project, specifically designed for eCommerce platform. It includes features like product category management, social profile setup, and image uploads — all built with a clean, modern, and responsive UI.",
-      image: AdminPanel,
-      tags: ["React JS", "Node.js", "MongoDB", "Express js", "Rest API"],
-      github: "https://github.com/darkhit18/Admin-Panel.git",
-      webapp: "https://admin-panel-v.netlify.app/",
+        "This Airbnb homes project is a comprehensive web application that allows users to browse, see, and book accommodations. It features user authentication, property listings with detailed information, and a responsive design for optimal viewing on various devices.",
+      image: Airbnb,
+      tags: ["React JS", "Node.js", "MongoDB", "mongoose" , "Express js", "Rest API"],
+      github: "https://github.com/darkhit18/StayHome-Mern-Stack.git",
+      webapp: "https://stayhome-mern-stack.onrender.com/",
     },
     {
       id: 1,
-      title: "Jwellary",
+      title: "Admin-Panel",
       description:
-        "A beautifully crafted jewelry website designed using Figma, featuring a modern and elegant UI/UX to showcase premium collections, product details, and a seamless shopping experience.",
-      image: jwellary,
-      tags: [ "HTML", "CSS", "JavaScript", "Figma"],
-      github: "https://github.com/darkhit18/TASK-2-NOVANECTAR.git",
-      webapp: "https://jwelllary.netlify.app/",
+        "An admin panel project that provides a user-friendly interface for managing and monitoring various aspects of a system or application. It includes features such as user management, data visualization, and reporting tools to facilitate efficient administration and decision-making.",
+      image: adminpanel,
+      tags: [ "React JS", "API", "Express js", "mongoose", "Tailwind css", "Javascript"],
+      github: "https://github.com/darkhit18/Admin-Panel.git",
+      webapp: "https://admin-panel-hzic.vercel.app/",
     },
     {
       id: 2,
-      title: "Image Background Remover",
+      title: "TODO-APP",
       description:
-        "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
-      image: removebgLogo,
-      tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
-      github: "https://github.com/darkhit18/RemoveYourBg.git",
-      webapp: "https://removeyorbg.netlify.app/",
+        " A simple and user-friendly TODO application that allows users to add, edit, and delete tasks, helping them stay organized and manage their daily activities efficiently.",
+      image: Todolist,
+      tags: ["React JS", "API", "Express js", "mongoose", "Tailwind css", "Javascript"],
+      github: "https://github.com/darkhit18/TODO-APP.git",
+      webapp: "https://todo-app-five-jet-11.vercel.app/",
     },
   ];  
